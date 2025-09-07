@@ -1,0 +1,37 @@
+.next/
+node_modules/
+*.log
+*.gz
+*.giz
+
+# Output
+out/
+build/
+dist/
+coverage/
+
+# Env files
+.env*
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ignore static export cache
+out/
+
+# Ignore package manager files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Ignore IDE files
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
