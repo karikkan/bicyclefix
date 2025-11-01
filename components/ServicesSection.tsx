@@ -26,7 +26,7 @@ export default function ServicesSection() {
     {
       icon: "ri-refresh-line",
       title: "Wheel & Tire Service",
-      description: "Wheel truing, spoke replacement, tire installation, and puncture repair for all bicycle types.",
+      description: "Wheel truing, spoke replacement, tire installation, and tube replacement for all bicycle types.",
       price: "Starting from AED 35",
       image: "https://bicyclefix.ae/465c4cbe2cf3ad292e62626ae5c13aa7.jpg"
     },

@@ -21,8 +21,8 @@ export default function Home() {
       <AboutSection />
       <ServicePackagesSection />
       <TestimonialsSection />
-      <ContactSection />
       <StoreSection />
+      <ContactSection />
       <LocationSection />
       <Footer />
     </div>
