@@ -382,7 +382,7 @@ export default function ContactSection() {
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-900">Phone</h4>
-                    <p className="text-gray-600">+971 54782 8406</p>
+                    <a href="tel:+971547828406" className="text-gray-600 hover:text-blue-600 transition-colors">+971 54782 8406</a>
                   </div>
                 </div>
                 <div className="flex items-center gap-3">

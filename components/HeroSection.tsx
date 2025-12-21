@@ -9,14 +9,6 @@ export default function HeroSection() {
     }
   };
 
-  const handleCall = () => {
-    window.open('tel:+971547828406', '_self');
-  };
-
-  const handleWhatsApp = () => {
-    window.open('https://wa.me/971547828406?text=Hi%2C%20I%20need%20bicycle%20repair%20service', '_blank');
-  };
-
   return (
     <section id="home" className="relative min-h-screen bg-cover bg-center bg-no-repeat" 
              style={{
@@ -44,23 +36,25 @@ export default function HeroSection() {
                 >
                   Book Repair Service
                 </button>
-                <button 
-                  onClick={handleCall}
-                  className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-green-600 transition-colors whitespace-nowrap cursor-pointer flex items-center justify-center gap-2"
+                <a 
+                  href="tel:+971547828406"
+                  className="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-green-600 transition-colors whitespace-nowrap cursor-pointer inline-flex items-center justify-center gap-2"
                 >
                   <i className="ri-phone-fill w-5 h-5 flex items-center justify-center"></i>
                   Call +971 54782 8406
-                </button>
+                </a>
               </div>
 
               <div className="flex flex-col sm:flex-row gap-4 mb-8">
-                <button 
-                  onClick={handleWhatsApp}
-                  className="bg-green-500 text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-green-400 transition-colors whitespace-nowrap cursor-pointer flex items-center justify-center gap-2"
+                <a 
+                  href="https://wa.me/971547828406?text=Hi%2C%20I%20need%20bicycle%20repair%20service"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="bg-green-500 text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-green-400 transition-colors whitespace-nowrap cursor-pointer inline-flex items-center justify-center gap-2"
                 >
                   <i className="ri-whatsapp-fill w-5 h-5 flex items-center justify-center"></i>
                   WhatsApp +971 54782 8406
-                </button>
+                </a>
               </div>
               
               <div className="grid grid-cols-3 gap-6 pt-8 border-t border-white/20">

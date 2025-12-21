@@ -85,7 +85,7 @@ export default function Footer() {
                 <div className="w-4 h-4 flex items-center justify-center">
                   <i className="ri-phone-line"></i>
                 </div>
-                <span>+971 54782 8406</span>
+                <a href="tel:+971547828406" className="hover:text-green-400 transition-colors">+971 54782 8406</a>
               </div>
               <div className="flex items-center space-x-2">
                 <div className="w-4 h-4 flex items-center justify-center">

@@ -272,7 +272,7 @@ export default function ContactSection() {
                         <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center"><i className="ri-phone-fill text-blue-600"></i></div>
                         <div>
                             <h4 className="font-semibold text-gray-900">Phone</h4>
-                            <p className="text-gray-600">+971 54782 8406</p>
+                            <a href="tel:+971547828406" className="text-gray-600 hover:text-blue-600 transition-colors">+971 54782 8406</a>
                         </div>
                     </div>
                     <div className="flex items-center gap-3">
@@ -314,20 +314,22 @@ export default function ContactSection() {
                     </div>
                   </div>
                   <div className="flex gap-3">
-                    <button
-                      onClick={() => window.open('tel:+971547828406', '_self')}
+                    <a
+                      href="tel:+971547828406"
                       className="flex-1 bg-red-600 text-white px-4 py-3 rounded-lg font-semibold hover:bg-red-700 transition-colors cursor-pointer flex items-center justify-center gap-2"
                     >
                       <i className="ri-phone-fill w-4 h-4 flex items-center justify-center"></i>
                       Call Now
-                    </button>
-                    <button
-                      onClick={() => window.open('https://wa.me/971547828406?text=EMERGENCY%3A%20I%20need%20urgent%20bicycle%20repair%20service', '_blank')}
+                    </a>
+                    <a
+                      href="https://wa.me/971547828406?text=EMERGENCY%3A%20I%20need%20urgent%20bicycle%20repair%20service"
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="flex-1 bg-green-600 text-white px-4 py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors cursor-pointer flex items-center justify-center gap-2"
                     >
                       <i className="ri-whatsapp-fill w-4 h-4 flex items-center justify-center"></i>
                       WhatsApp
-                    </button>
+                    </a>
                   </div>
                 </div>
               <div className="bg-orange-50 border border-orange-200 rounded-lg p-6">
@@ -340,13 +342,15 @@ export default function ContactSection() {
                           <p className="text-orange-700 text-sm">Need e-scooter repair? Visit our specialist service</p>
                       </div>
                   </div>
-                  <button
-                      onClick={() => window.open('https://escooterfix.ae', '_blank')}
-                      className="w-full bg-orange-600 text-white px-4 py-3 rounded-lg font-semibold hover:bg-orange-700 transition-colors flex items-center justify-center gap-2"
+                  <a
+                      href="https://escooterfix.ae"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full bg-orange-600 text-white px-4 py-3 rounded-lg font-semibold hover:bg-orange-700 transition-colors flex items-center justify-center gap-2 inline-block text-center"
                   >
                       <i className="ri-external-link-line w-4 h-4"></i>
                       Visit EScooterFix.ae
-                  </button>
+                  </a>
               </div>
           </div>
         </div>

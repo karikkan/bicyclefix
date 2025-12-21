@@ -60,12 +60,12 @@ export default function Header() {
             >
               Book Service
             </button>
-            <button 
-              onClick={() => window.open('tel:+971547828406', '_self')}
-              className="border-2 border-green-500 text-green-400 px-6 py-2 rounded-full font-semibold hover:bg-green-500 hover:text-white transition-colors whitespace-nowrap cursor-pointer"
+            <a 
+              href="tel:+971547828406"
+              className="border-2 border-green-500 text-green-400 px-6 py-2 rounded-full font-semibold hover:bg-green-500 hover:text-white transition-colors whitespace-nowrap cursor-pointer inline-block text-center"
             >
               Call +971 54782 8406
-            </button>
+            </a>
           </div>
           <button onClick={toggleMobileMenu} className="md:hidden p-2" aria-label="Open main menu">
             <div className="w-6 h-6 flex items-center justify-center">
@@ -123,12 +123,12 @@ export default function Header() {
               >
                 Book Service
               </button>
-              <button 
-                onClick={() => window.open('tel:+971547828406', '_self')}
-                className="border-2 border-green-500 text-green-400 px-6 py-3 rounded-full font-semibold hover:bg-green-500 hover:text-white transition-colors whitespace-nowrap cursor-pointer w-full mt-4"
+              <a 
+                href="tel:+971547828406"
+                className="border-2 border-green-500 text-green-400 px-6 py-3 rounded-full font-semibold hover:bg-green-500 hover:text-white transition-colors whitespace-nowrap cursor-pointer w-full mt-4 inline-block text-center"
               >
                 Call +971 54782 8406
-              </button>
+              </a>
             </div>
           </div>
         )}
