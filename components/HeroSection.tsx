@@ -23,7 +23,7 @@ export default function HeroSection() {
                 <br />
                 <span className="text-lime-300">Repair Services</span>
                 <br />
-                Across UAE
+                Across Dubai & Sharjah
               </h1>
               <p className="text-xl mb-8 leading-relaxed opacity-90">
                 Professional bike repair and maintenance services across Dubai, Sharjah . 

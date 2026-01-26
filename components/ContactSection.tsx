@@ -206,7 +206,7 @@ export default function ContactSection() {
 
               <div className="mb-6">
                 <label htmlFor="location" className="block text-sm font-medium text-gray-700 mb-2">
-                  Location in UAE *
+                  Location in Dubai Or Sharjah *
                 </label>
                 <div className="relative">
                   <select

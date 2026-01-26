@@ -21,9 +21,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "BicycleFix UAE - Professional Bicycle Repair Services | Dubai, Abu Dhabi, Sharjah",
-  description: "Leading bicycle repair and maintenance services across UAE. Expert bike mechanics in Dubai, Abu Dhabi, Sharjah. Quick repairs, tune-ups, and parts replacement. Book now!",
-  keywords: "bicycle repair UAE, bike service Dubai, cycle repair Abu Dhabi, bicycle maintenance Sharjah, bike mechanic UAE, bicycle shop Dubai",
+  title: "BicycleFix UAE - Professional Bicycle Repair Services | Dubai, Sharjah",
+  description: "Leading bicycle repair and maintenance services across UAE. Expert bike mechanics in Dubai, Sharjah. Quick repairs, tune-ups, and parts replacement. Book now!",
+  keywords: "bicycle repair UAE, bike service Dubai, bicycle maintenance Sharjah, bike mechanic UAE, bicycle shop Dubai",
   openGraph: {
     title: "BicycleFix UAE - Professional Bicycle Repair Services",
     description: "Expert bicycle repair and maintenance services across UAE",

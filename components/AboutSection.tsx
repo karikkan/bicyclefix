@@ -18,7 +18,7 @@ export default function AboutSection() {
               UAE's Trusted Bicycle Repair Experts Since 2019
             </h2>
             <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-              BicycleFix has been serving the cycling community across UAE with professional, 
+              BicycleFix has been serving the cycling community across Dubai & Sharjah with professional, 
               reliable bicycle repair and maintenance services. Our team of certified mechanics 
               brings years of experience and passion for cycling to every repair.
             </p>

@@ -55,7 +55,7 @@ export default function ServicesSection() {
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             From quick fixes to complete overhauls, our certified mechanics provide expert service 
-            for all types of bicycles across UAE
+            for all types of bicycles across Dubai & Sharjah.
           </p>
         </div>
         

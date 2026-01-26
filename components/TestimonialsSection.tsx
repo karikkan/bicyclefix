@@ -11,7 +11,7 @@ export default function TestimonialsSection() {
     },
     {
       name: "Sarah Johnson",
-      location: "Abu Dhabi",
+      location: "Al Barsha",
       rating: 5,
       review: "Amazing mobile service! They came to my office and fixed my bike's brakes on the spot. The mechanic was knowledgeable and explained everything clearly. Will definitely use again.",
       avatar: "https://bicyclefix.ae/63441b21c6340bc2430da50634266a51.jpg"
@@ -20,7 +20,7 @@ export default function TestimonialsSection() {
       name: "Mohammad Hassan",
       location: "Sharjah",
       rating: 5,
-      review: "Best bicycle repair service in UAE! They completely overhauled my road bike and it rides like new. Fair pricing, genuine parts, and excellent customer service. Thank you BicycleFix!",
+      review: "Best bicycle repair service in Dubai! They completely overhauled my road bike and it rides like new. Fair pricing, genuine parts, and excellent customer service. Thank you BicycleFix!",
       avatar: "https://bicyclefix.ae/d8907f1381fbbf8c353f95728eade9e0.jpg"
     },
     {
@@ -34,7 +34,7 @@ export default function TestimonialsSection() {
       name: "Omar Al Zaabi",
       location: "Al Ain",
       rating: 5,
-      review: "Great experience with BicycleFix! Quick appointment booking, transparent pricing, and quality work. My hybrid bike works perfectly now. Definitely the best in UAE.",
+      review: "Great experience with BicycleFix! Quick appointment booking, transparent pricing, and quality work. My hybrid bike works perfectly now. Definitely the best in Dubai.",
       avatar: "https://bicyclefix.ae/8018417020d9c8080fc1d91f780630dd.jpg"
     },
     {
@@ -54,7 +54,7 @@ export default function TestimonialsSection() {
             What Our Customers Say
           </h2>
           <p className="text-xl text-gray-600">
-            Trusted by cyclists across UAE for professional bicycle repair services
+            Trusted by cyclists across Dubai & Sharjah for professional bicycle repair services
           </p>
         </div>
         

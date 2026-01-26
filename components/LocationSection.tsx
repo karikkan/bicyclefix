@@ -61,7 +61,7 @@ export default function LocationSection() {
             <div className="bg-white rounded-2xl overflow-hidden shadow-lg">
               <div className="p-6 border-b">
                 <h3 className="text-xl font-bold text-gray-900 mb-2">Find Us on the Map</h3>
-                <p className="text-gray-600">Serving customers across all UAE Emirates</p>
+                <p className="text-gray-600">Serving customers across Dubai & Sharjah</p>
               </div>
               
               <div className="relative h-96">
@@ -83,7 +83,7 @@ export default function LocationSection() {
                   <i className="ri-time-line text-xl text-green-600"></i>
                 </div>
                 <h4 className="font-bold text-gray-900 mb-2">Quick Response</h4>
-                <p className="text-gray-600 text-sm">Mobile service reaches you within 2 hours across Dubai, Abu Dhabi, and Sharjah</p>
+                <p className="text-gray-600 text-sm">Mobile service reaches you within 2 hours across Dubai and Sharjah</p>
               </div>
               
               <div className="bg-white rounded-xl p-6 shadow-lg text-center">
